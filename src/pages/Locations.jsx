@@ -37,7 +37,7 @@ const Locations = () => {
                 <LocationCard
                     title="Indirapuram Studio"
                     address="Shop no 18, GDA Market, Makanpur, Nyay Khand 1, Indirapuram, Ghaziabad, Uttar Pradesh 201014"
-                    phone="+91 7011239623"
+                    phone="+91 9871950835"
                     email="Headblack933@gmail.com"
                     imageSrc="/images/gallery3.jpeg"
                     mapSrc="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.956699317208!2d77.3626294!3d28.6305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce550f28a7eef%3A0xb21b19cae6d1c867!2sNyay%20Khand%201%2C%20Indirapuram%2C%20Ghaziabad%2C%20Uttar%20Pradesh%20201014!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"

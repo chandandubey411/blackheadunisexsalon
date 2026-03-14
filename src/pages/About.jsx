@@ -42,7 +42,7 @@ const About = () => {
                                 className="w-full h-auto object-cover grayscale-[20%] group-hover:grayscale-0 smooth-transition scale-100 group-hover:scale-105 duration-700"
                             />
                             <div className="absolute bottom-0 left-0 bg-primary/90 text-white p-6 w-full transform translate-y-2 group-hover:translate-y-0 opacity-90 group-hover:opacity-100 transition-all duration-300">
-                                <p className="font-serif text-xl md:text-2xl font-bold">Sandy Singh</p>
+                                <p className="font-serif text-xl md:text-2xl font-bold">Mr. Sandy Singh</p>
                                 <p className="text-accent text-xs uppercase tracking-widest mt-1">Visionary & Founder</p>
                             </div>
                         </div>

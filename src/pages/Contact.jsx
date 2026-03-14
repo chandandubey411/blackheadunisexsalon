@@ -165,6 +165,10 @@ const Contact = () => {
                                         <a href="tel:+917011239623" className="hover:text-accent transition-colors">+91 7011239623</a>
                                     </div>
                                     <div className="flex items-center">
+                                        <Phone size={18} className="text-accent mr-3 flex-shrink-0" />
+                                        <a href="tel:+917011239623" className="hover:text-accent transition-colors">+91 9871950835</a>
+                                    </div>
+                                    <div className="flex items-center">
                                         <Mail size={18} className="text-accent mr-3 flex-shrink-0" />
                                         <a href="mailto:Headblack933@gmail.com" className="hover:text-accent transition-colors">Headblack933@gmail.com</a>
                                     </div>

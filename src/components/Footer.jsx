@@ -71,6 +71,10 @@ const Footer = () => {
                                 <a href="tel:+917011239623" className="hover:text-white transition-colors">+91 7011239623</a>
                             </li>
                             <li className="flex items-center">
+                                <Phone size={16} className="mr-3 text-accent" />
+                                <a href="tel:+917011239623" className="hover:text-white transition-colors">+91 9871950835</a>
+                            </li>
+                            <li className="flex items-center">
                                 <Mail size={16} className="mr-3 text-accent" />
                                 <a href="mailto:Headblack933@gmail.com" className="hover:text-white transition-colors">Headblack933@gmail.com</a>
                             </li>

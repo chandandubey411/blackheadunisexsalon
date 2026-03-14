@@ -1,4 +1,4 @@
-import { ChevronRight, Clock, MapPin, IndianRupee } from 'lucide-react';
+import { ChevronRight, Clock, MapPin } from 'lucide-react';
 
 const ServiceCard = ({ service, isExpanded, onClick }) => {
     return (
@@ -40,16 +40,12 @@ const ServiceCard = ({ service, isExpanded, onClick }) => {
                         {service.description}
                     </p>
 
-                    <div className="grid grid-cols-2 gap-4 pt-2">
-                        <div className="flex items-center text-primary font-medium">
-                            <IndianRupee size={16} className="text-accent mr-2" />
-                            <span>{service.price}</span>
-                        </div>
-                        <div className="flex items-center text-bodytext text-sm">
+                    {service.duration && (
+                        <div className="flex items-center text-bodytext text-sm pt-2">
                             <Clock size={16} className="text-accent mr-2" />
                             <span>{service.duration}</span>
                         </div>
-                    </div>
+                    )}
 
                     {service.offer && (
                         <div className="bg-accent/10 border border-accent/20 text-accent font-medium text-xs uppercase tracking-widest p-3 text-center">
